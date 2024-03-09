@@ -1,0 +1,1 @@
+Hey Zeal Study web portal provided the articles on technology, News, entertainment, politics, sports. To know complete information about our portal visit the our main [zeal study](https://zealstudy.in/) web portal. To give any suggestions comment below.
